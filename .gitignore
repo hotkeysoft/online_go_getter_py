@@ -1,0 +1,11 @@
+__pycache__
+.vscode
+*.log
+*.bak
+/*.egg-info
+/build
+/dist
+.coverage
+htmlcov
+/.eggs
+/games
